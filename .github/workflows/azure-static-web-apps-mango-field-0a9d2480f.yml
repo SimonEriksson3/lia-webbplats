@@ -29,8 +29,8 @@ jobs:
         id: idtoken
         with:
           script: |
-            const core = require('@actions/core')
-            return await core.getIDToken()
+            const actionCore = require('@actions/core')
+            return await actionCore.getIDToken()
           result-encoding: string
 
       - name: Deploy to Azure Static Web Apps
