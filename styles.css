@@ -4,6 +4,10 @@
     --secondary: #cad9f8;
     --text-main: #334155;
     --highlight: #ff9f43;
+    --ongoing-text: #c97c35;
+    --ongoing-bg: #ffe7d0;
+    --finished-text: #26734d;
+    --finished-bg: #e0f2e9;
 }
 
 body {
@@ -28,7 +32,7 @@ header {
     border-radius: 0.8rem;
     margin: 0 0 1.5rem 0;
     padding: 1.2rem 1.5rem;
-    box-shadow: 0 8px 24px #dfdede;
+    box-shadow: 0 8px 12px #c0c0c0;
 }
 
 header h1 {
@@ -43,7 +47,7 @@ section:not(.info-grid):not(.avslut) {
 }
 
 h1 {
-    color: #edf3fd;
+    color: #ffffff;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
@@ -53,8 +57,94 @@ h2 {
     margin-bottom: 0.6rem;
 }
 
-.teknisk-profil li {
 
+.projekt-kort {
+    border: 1px solid var(--secondary);
+    border-left: 4px solid var(--primary);
+    border-radius: 12px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+    background-color: #f8faff;
+    box-shadow: 0 4px 12px #dfdede;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projekt-kort:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px #cccbcb;
+}
+
+.projekt-kort > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.projekt-kort h3 {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.projekt-kort h3 a,
+.projekt-kort > a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.projekt-kort span {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.projekt-kort span.ongoing {
+    background-color: var(--ongoing-bg);
+    color: var(--ongoing-text);
+}
+
+.projekt-kort span.finished {
+    background-color: var(--finished-bg);
+    color: var(--finished-text);
+}
+
+.projekt-kort span.projekt-typ {
+    background-color: var(--primary);
+    color: white;
+    margin-left: 1rem;
+    border-radius: 12px;
+}
+
+.projekt-kort p {
+    line-height: 1.6;
+    margin-bottom: 1.8rem;
+}
+
+.projekt-kort > a {
+    display: inline-block;
+    font-weight: 600;
+    padding: 0.4rem 0;
+    border-bottom: 2px solid var(--secondary);
+    transition: color 0.2s ease;
+}
+
+.projekt-kort a:hover {
+    color: var(--highlight);
+}
+
+.projekt-kort img {
+    width: 18px;
+    height: 18px;
+    margin-right: 2px;
+    transform: translateY(2px);
+}
+
+.teknisk-profil strong {
+    color: var(--primary)
 }
 
 .avslut {
@@ -132,8 +222,12 @@ h2 {
 }
 
 .kontakt-list strong {
-    color: rgba(255, 255, 255, 0.85);
+    color: rgb(255, 255, 255);
     font-weight: 600;
+}
+
+#mitt-namn {
+    font-size: 19px;
 }
 
 #me-image {
@@ -160,6 +254,8 @@ h2 {
     border-radius: 0.8rem;
     padding: 0.5rem 0.5rem;
     font-weight: 350;
+    font-size: 15px;
+    text-align: center;
 }
 
 #github {
@@ -194,6 +290,10 @@ footer {
     align-items: center;
     position: relative;
     top: 2rem;
+}
+
+footer p {
+    color: rgba(82, 82, 82, 0.85)
 }
 
 /* Mobilanpassning */
