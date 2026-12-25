@@ -57,6 +57,24 @@ h2 {
     margin-bottom: 0.6rem;
 }
 
+.show-phone {
+    background: none;
+    border: none;
+    color: #ff9f43;
+    cursor: pointer;
+    font: inherit;
+    text-decoration: underline;
+    padding: 0;
+}
+
+.show-phone:hover {
+    color: #ffc078;
+}
+
+.phone-number {
+    color: #65cbba;
+    font-weight: 600;
+}
 
 .projekt-kort {
     border: 1px solid var(--secondary);
@@ -195,7 +213,7 @@ h2 {
     justify-content: space-between;
     gap: 2rem;
     margin-top: 2rem;
-    padding-bottom: 2rem;
+    padding-bottom: 0.5rem;
 }
 
 .kontakt-list {
@@ -219,6 +237,11 @@ h2 {
 .kontakt-list li {
     margin-bottom: 0.5rem;
     color: #ffffff;
+        display: grid;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: 0.5rem;
+    margin-bottom: 0.75rem;
 }
 
 .kontakt-list strong {
@@ -228,6 +251,8 @@ h2 {
 
 #mitt-namn {
     font-size: 19px;
+    font-weight: bold;
+    text-shadow: 5px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 #me-image {
@@ -297,7 +322,7 @@ footer p {
 }
 
 /* Mobilanpassning */
-@media (max-width: 500px) {
+@media (max-width: 768px) {
     main {
         padding: 1.5rem;
     }
@@ -312,7 +337,34 @@ footer p {
         gap: 0.5rem;
     }
 
-    .info {
-        
+    .om-mig {
+        flex-direction: column;
+        align-items:normal;
+        gap: 1rem;
+    }
+
+    #me-image {
+        order: -1;
+        width: 10rem;
+        height: 10rem;
+        max-width: 10rem;
+        object-fit: cover;
+        border-radius: 50%;
+        margin: 0 auto;
+        border: 2px solid var(--highlight);
+    }
+
+    .kontakt-list li {
+        margin-bottom: 0.7rem;
+    }
+
+    .kontakt-list {
+        border-top: 1px solid rgba(171, 171, 171, 0.25);
+        padding-top: 1rem;
+    }
+
+    #mitt-namn {
+        font-weight: bold;
+        text-shadow: 5px 2px 4px rgba(0, 0, 0, 0.3);
     }
 }

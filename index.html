@@ -19,11 +19,35 @@
             <div class="om-mig">
                 <ul class="kontakt-list">
                     <p id="mitt-namn">Simon Eriksson<p>
-                    <li><strong>E-post: </strong><a href="mailto:rsnnills@gmail.com">rsnnills@gmail.com</a></li>
-                    <li><strong>Telefonnummer: </strong>+46760191916</li>
-                    <li><strong>Ort: </strong>Kvidinge, Skåne</li>
-                    <li><strong>LinkedIn: </strong><a href="https://www.linkedin.com/in/simon-eriksson-928946445">Simon Eriksson</a></li>
-                    <li><strong>GitHub: </strong><a href="https://github.com/SimonEriksson3">SimonEriksson3</a></li>
+                    <li>
+                        <strong>E-post:</strong>
+                        <span>
+                            <span id="email-address" hidden>
+                                <a href="mailto:rsnnills@gmail.com">rsnnills@gmail.com</a>
+                            </span>
+                            <button id="show-email" class="show-phone">Visa e-post</button>
+                        </span>
+                    </li>
+                    <li>
+                        <strong>Telefon:</strong>
+                        <span>
+                            <span id="phone-number" class="phone-number" hidden>+46760191916
+                            </span>
+                            <button id="show-phone" class="show-phone">Visa nummer</button>
+                        </span>
+                    </li>
+                    <li>
+                        <strong>Ort:</strong>
+                        <span>Kvidinge, Skåne</span>
+                    </li>
+                    <li>
+                        <strong>LinkedIn:</strong>
+                        <span><a href="https://www.linkedin.com/in/simon-eriksson-928946445">Simon Eriksson</a></span>
+                    </li>
+                    <li>
+                        <strong>GitHub:</strong>
+                        <span><a href="https://www.github.com/SimonEriksson3">SimonEriksson3</a></span>
+                    </li>
                 </ul>
                 <img id="me-image" src="images/jag.jpg">
             </div>
@@ -145,6 +169,26 @@
             <p>© 2026 Simon Eriksson</p>
         </footer>
     </main>
+
+    <script>
+        // Telefonnummer
+        const showPhone = document.getElementById("show-phone");
+        const phoneNumber = document.getElementById("phone-number");
+
+        showPhone.addEventListener("click", function() {
+            phoneNumber.hidden = false;
+            showPhone.hidden = true;
+        });
+
+        // E-post
+        const showEmail = document.getElementById("show-email");
+        const emailAddress = document.getElementById("email-address");
+
+        showEmail.addEventListener("click", function() {
+            emailAddress.hidden = false;
+            showEmail.hidden = true;
+        });
+    </script>
 
 </body>
 </html>
